@@ -186,7 +186,7 @@
     <div class="table-wrap"><table>
       <tr><th>Allocation</th><th class="num">Share</th><th class="num">BOSS</th><th>Status</th></tr>
       <tr><td>Vesting</td><td class="num">50%</td><td class="num">500,000,000</td><td><span class="chip chip-live">Live</span></td></tr>
-      <tr><td>Locked reserve</td><td class="num">30%</td><td class="num">300,000,000</td><td><span class="chip chip-plan">Lock contract planned</span></td></tr>
+      <tr><td>Locked reserve</td><td class="num">30%</td><td class="num">300,000,000</td><td><span class="chip chip-plan">Not locked yet</span></td></tr>
       <tr><td>Community</td><td class="num">10%</td><td class="num">100,000,000</td><td><span class="chip chip-live">Live</span></td></tr>
       <tr><td>Founders</td><td class="num">10%</td><td class="num">100,000,000</td><td><span class="chip chip-plan">Minimum 5-year lock planned</span></td></tr>
       <tr><td><b>Total</b></td><td class="num"><b>100%</b></td><td class="num"><b>1,000,000,000</b></td><td></td></tr>
@@ -196,15 +196,15 @@
     <p>500,000,000 BOSS sit in the vesting contract <a href="https://bscscan.com/token/0x58cd0fEEA37e9039F3E2f21f63385ba66253cD00?a=0x10E5dcA5748B99a1877CEA5A1c83Fa200173D324"><code>0x10E5…D324</code></a>. This is the members' share: each tier activation reserves BOSS worth the activation for that member, released monthly over 60 months (see Vesting mode). BOSS that no position has reserved stays in the contract.</p>
 
     <h3>Locked reserve · 30%</h3>
-    <p>300,000,000 BOSS are set aside as a long-term reserve, to be moved into a dedicated lock contract. <b>That contract is not deployed yet.</b> Until it is, the reserve is held by the deployer wallet <a href="https://bscscan.com/token/0x58cd0fEEA37e9039F3E2f21f63385ba66253cD00?a=0x2Fd3A13c824E8676865c56e4Cb3c006030671820"><code>0x2Fd3…1820</code></a>.</p>
+    <p>300,000,000 BOSS are set aside as a long-term reserve, held in the BOSS Network liquidity contract <a href="https://bscscan.com/token/0x58cd0fEEA37e9039F3E2f21f63385ba66253cD00?a=0x407B27ace7CaEAF47A92C40fcc0cb4a5aB3b8DaC"><code>0x407B…8DaC</code></a>, which also supplies the BOSS in the BOSS/USDT pool on PancakeSwap. The contract has a one-way lock. <b>It is not switched on yet,</b> so the owner can still withdraw the reserve.</p>
 
     <h3>Community · 10%</h3>
-    <p>100,000,000 BOSS fund the community: rewards, airdrops and campaigns, and the BOSS that provides market liquidity in the BOSS/USDT pool on PancakeSwap and in the BOSS Network liquidity contract.</p>
+    <p>100,000,000 BOSS fund the community: rewards, airdrops and campaigns. They are held by the community wallet <a href="https://bscscan.com/token/0x58cd0fEEA37e9039F3E2f21f63385ba66253cD00?a=0x3C802AaB8F291328956c4Be5A303FAAE362caA95"><code>0x3C80…aA95</code></a>.</p>
 
     <h3>Founders · 10%</h3>
-    <p>100,000,000 BOSS belong to the founders and are to be locked for a minimum of 5 years, aligning the founders with the long-term network. <b>The lock contract is still to come;</b> until then this share is held by the deployer wallet.</p>
+    <p>100,000,000 BOSS belong to the founders and are to be locked for a minimum of 5 years, aligning the founders with the long-term network. <b>The lock contract is still to come;</b> until then this share is held by the founders wallet <a href="https://bscscan.com/token/0x58cd0fEEA37e9039F3E2f21f63385ba66253cD00?a=0x31dfa5Ec0A2C10aA4Eb582fbcb0272cbD3F7F461"><code>0x31df…F461</code></a>.</p>
 
-    <div class="note"><p><b>Verify it yourself.</b> Every holder above can be checked on BscScan. The 30% reserve and the 10% founders share are not yet locked on-chain; this paper will be updated with the lock contract addresses once they are deployed.</p></div>
+    <div class="note"><p><b>Verify it yourself.</b> Every holder above can be checked on BscScan. The 30% reserve and the 10% founders share are not yet locked on-chain; this paper will be updated when they are.</p></div>
   </section>
 
   <!-- 5. Vesting mode -->
@@ -282,12 +282,12 @@
     <p class="eyebrow">Roadmap</p>
     <h2>Next steps</h2>
     <ol class="road">
-      <li><b>Reserve lock contract.</b> Deploy the lock contract and move the 300,000,000 BOSS reserve into it.</li>
+      <li><b>Reserve lock.</b> Switch on the one-way lock of the liquidity contract that holds the 300,000,000 BOSS reserve.</li>
       <li><b>Founders' lock.</b> Lock the 100,000,000 BOSS founders share on-chain for a minimum of 5 years.</li>
       <li><b>Exchanger wallets and reward pool.</b> Add exchanger wallets and fund the reward pool from trading.</li>
       <li><b>Deeper liquidity.</b> Grow the BOSS/USDT pool so larger trades move the price less.</li>
     </ol>
-    <p class="muted">This paper will be updated with the lock contract addresses as each step is completed.</p>
+    <p class="muted">This paper will be updated as each step is completed.</p>
   </section>
 
   <!-- 10. Risks -->
