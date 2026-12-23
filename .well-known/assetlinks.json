@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "pro.bossnetwork.app",
+      "sha256_cert_fingerprints": ["35:0C:F4:87:92:3B:21:61:1B:B7:49:69:8A:6F:9A:A8:20:0E:5E:37:76:CF:E1:89:FE:44:61:C7:A2:E9:31:0C"]
+    }
+  }
+]
